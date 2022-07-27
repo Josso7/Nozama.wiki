@@ -1,0 +1,1 @@
+![DB Schema](https://github.com/Josso7/Nozama/blob/main/wiki-images/db-schema.png)
