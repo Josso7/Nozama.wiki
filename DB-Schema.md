@@ -1,1 +1,1 @@
-![DB Schema](https://github.com/Josso7/Nozama/blob/main/wiki-images/Nozama.pdf)
+![DB Schema](https://github.com/Josso7/Nozama/blob/main/wiki-images/Nozama.png)
