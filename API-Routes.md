@@ -19,7 +19,7 @@
 ## Shopping Cart
 
 - `GET /cart/<cart_id>`
-- `POST /cart
+- `POST /cart`
 - `PUT /cart/<cart_id>`
 - 
 
