@@ -21,7 +21,6 @@
 - `GET /cart/<cart_id>`
 - `POST /cart`
 - `PUT /cart/<cart_id>`
-- 
 
 ## Shopping Cart Items
 
